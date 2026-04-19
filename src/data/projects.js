@@ -2,7 +2,8 @@
 // import project1 from '../assets/projects/project1.png';
 import phishingImg from '../Phishing_detection_website.png'; // Example using your existing file
 import Taskmanagersite from '../Task-Manager-site.png'; // Example using your existing file
-import meetingschedular from '../smart-meeting-schedular.png'
+import meetingschedular from '../smart-meeting-schedular.png';
+import temproom from '../Temp_Room_Project.png';
 
 export const projects = [
  {
@@ -49,7 +50,30 @@ export const projects = [
     live: "https://github.com/aak-na/Smart-Meet-Scheduler"
   },
   featured: true
+},
+{
+  id: 4,
+  title: "Temp Room",
+  image: temproom,
+  description: "A real-time chat application with temporary rooms where messages are automatically deleted after inactivity or when a session ends.",
+  problem: "Most chat platforms store messages permanently, raising privacy concerns and requiring unnecessary authentication for short-term conversations.",
+  solution: "Built a real-time chat application using React, Node.js, and Socket.io that allows users to create or join rooms without login. Implemented automatic message deletion after 10 minutes of inactivity and manual session termination.",
+  impact: "Enhanced user privacy and reduced data storage by introducing temporary communication channels with zero data persistence.",
+  tech: ["React.js", "Node.js", "Express.js", "Socket.io", "MongoDB"],
+  features: [
+    "Real-time messaging using WebSockets (Socket.io)",
+    "Auto-deletion of chat rooms after 10 minutes of inactivity",
+    "Manual 'End Session' feature to instantly delete chats",
+    "Unique room ID generation and sharing",
+    "No authentication required (instant access)"
+  ],
+  links: {
+    github: "https://github.com/aak-na/temp_room",
+    live: "https://temp-room-1.onrender.com"
+  },
+  featured: true
 }
+
 
 
 ];

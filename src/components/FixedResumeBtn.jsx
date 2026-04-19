@@ -1,10 +1,11 @@
 import { FileDown } from 'lucide-react';
 import { motion } from 'framer-motion';
+import resumePdf from '../assets/resume.pdf';
 
 const FixedResumeBtn = () => {
   return (
     <motion.a
-      href="/resume.pdf"
+      href={resumePdf}
       download="Aakash_Narayan_Resume.pdf"
       initial={{ y: 100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
